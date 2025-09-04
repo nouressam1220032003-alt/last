@@ -1,0 +1,496 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.bottom h4:hover{
+
+    color: #A3381C;
+    border-bottom: #A3381C 1px;
+    transition: 2px all ;
+    animation: underline-move 2s infinite linear;
+}
+body {
+  overflow-x: hidden;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.owl-carousel {
+  overflow: hidden;
+}
+
+/* .owl-nav {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+transform: translateY(-50%);
+}
+
+.owl-nav button {
+  background: rgba(0,0,0,0.5);
+  color: black !important;
+  border: 1px solid;
+  padding: 10px;
+  border-radius: 20%;
+  cursor: pointer;
+  font-size: 100px !important;
+   z-index: 1000;
+}
+
+.owl-nav button:hover {
+  background-color: black !important;
+  color: #fff !important;
+} */
+
+
+
+
+.bottt{
+
+ 
+        background-color: #a83c1c !important;
+        color: white !important;
+}
+
+#input-nour:focus{
+ 
+      box-shadow: none !important;
+  
+}
+.left-nav a{
+    text-decoration: none;
+    color: black;
+    transition: all .3 ease;
+}
+.left-nav a:hover{
+color: #a83c1c;
+transition: all .3 ease;
+
+}
+.contactus{
+    color: black;
+    transition: all .3s ease;
+}
+.contactus:hover{
+color:#a83c1c;
+transition: all .3s ease;
+
+}
+.tik a{
+    color: black;
+    font-size: 15px;
+    transition: all .3 ease;
+
+}
+
+
+
+.tik a:hover{
+color: #a83c1c;
+transition: all .3 ease;
+
+}
+.eng {
+  color: black;
+    transition: all .3 ease;
+}
+.eng:hover{
+  color:#a83c1c !important;
+    transition: all .3 ease;
+}
+.mo{
+  color: black;
+    transition: all .3 ease;    
+
+}
+.mo:hover{
+color:#a83c1c !important;
+    transition: all .3 ease;
+
+}
+.tooltip-black {
+  --bs-tooltip-bg: black;   
+  --bs-tooltip-color: #fff; 
+}
+.icons button {
+
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.4s ease;
+}
+.icons button:hover
+{
+  color: white;
+  background-color: black;
+}
+ form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    .error {
+      color: red;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+
+    .getintouch{
+      transition: all .7s ease;
+    }
+.getintouch:hover{
+background-color: #A3381C !important;
+      transition: all .7s ease !important;
+
+}
+.card:hover .icons button {
+ 
+  opacity: 1;
+  transform: scale(0.7);
+}
+.icons button:nth-child(1) { 
+    transition-delay: 0.1s; 
+ }
+.icons button:nth-child(2) { transition-delay: 0.3s; }
+.icons button:nth-child(3) { transition-delay: 0.3s; }
+.icons button:nth-child(4) { transition-delay: 0.3s; }
+.blog a{
+
+  text-decoration: none;
+  color: black;
+  transition: all 0.3 ease;
+}
+.blog a:hover{
+color: #a83c1c;
+   transition: all 0.3 ease;
+
+}
+.first{
+  background-size: contain;
+background-position: right;
+background-repeat: no-repeat;
+height: 500px;
+  background-image: url(https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/slide1-demo3.png);
+}
+.second{
+background-size: contain;
+background-position: right;
+background-repeat: no-repeat;
+height: 500px;
+background-image: url(https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/slide2-demo3.png);
+}
+.third{
+  background-size: contain;
+background-position: right;
+background-repeat: no-repeat;
+height: 500px;
+background-image: url(https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/slide3-demo3.png);
+}
+.gg{
+  
+  transition: all 0.5 ease;
+  transform: translate(-55px);
+}
+.gg:hover{
+  background-color: black;
+  color: white;
+transition: all 0.5 ease;
+
+}
+.card-img {
+  transition: transform 0.6s ease;
+}
+
+.vv:hover .card-img {
+  transform: scale(1.1); 
+}
+
+.boot:hover{
+transform: scale(1.1); 
+
+transition: all 0.3s ease-in-out;
+
+}
+.inputtt::placeholder{
+  color: #6c757d !important;
+}
+.inputtt{
+  border: 1px solid red !important;
+}
+#myDiv {
+  
+
+    transition: all 0.6s ease;
+    opacity: 1;             
+    transform: translateY(-20px); 
+  }
+  .classs{
+    transition: all .3s ease;
+  }
+ .classs:hover{
+    color: red !important;
+        transition: all .3s ease;
+        cursor: pointer;
+
+ }
+ 
+  
+.scroll-butt{
+  background-color: #000 !important;
+  color: white !important;
+  padding: 15px 20px !important ;
+  border-radius: 5px !important;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+.scroll-butt:hover{
+   background-color: #A3381C !important;
+}
+
+  #myDiv.fixed {
+    background-color: white;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.6s ease;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 1;              
+    transform: translateY(0); 
+  }
+
+  .sale-text {
+  font-size: 150px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: transparent;                 
+  -webkit-text-stroke: 1px #e6cfc7;   
+   
+  letter-spacing: 5px;
+  text-align: center !important;
+  bottom: -70px;
+  left: 300px;
+  
+  pointer-events: auto;
+}
+.sale-text {
+  transition: transform 0.4s ease; 
+}
+
+.sale-text:hover {
+  transform: translateY(20px); 
+}
+.hh:hover{
+background-color: #f8ecec !important;
+
+}
+.item{
+  transition: all 0.3s ease;
+
+}
+.item:hover{
+opacity: 0.3;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.item{
+    transition: all .7s ease;
+
+}
+.itemm:hover{
+  transition: all .7s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+}
+
+.owl-carousel .card-body {
+  padding: 10px;   
+}
+.ab{
+
+  padding: 5px 45px; 
+}
+.arrow-icon{
+   transition: all 0.7s ease;
+   font-size: 20px;
+}
+.arrow-icon:hover{
+  color:#A3381C;
+  transition: all 0.7s ease;
+  cursor: pointer;
+}
+.foot a{
+  text-decoration: none !important;
+  color: black ;
+  transition: all .7s ease;
+}
+.foot a:hover{
+  color: #A3381C !important;
+    transition: all .7s ease;
+
+}
+.led{
+transition: all .7s ease;
+}
+.card:hover .led{
+  opacity: 0.7;
+  transition: all .7s ease;
+
+}
+.mb-0{
+   text-decoration: none;
+  color: black;
+}
+.form-control:focus{
+ box-shadow: none !important;
+}
+.products-link {
+      position: relative;
+      text-decoration: none;
+      font-weight: 500;
+      color: #000; 
+    }
+
+ 
+    .products-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 15px;   
+      width: 0;
+      height: 2px;
+      background-color: black; 
+      transition: width 0.4s ease-in-out;
+    }
+
+    
+    .products-link:hover::after {
+      width: 100%;
+    }
+.products-linkk {
+      position: relative;
+      text-decoration: none;
+      font-weight: 500;
+      color: #000; 
+    }
+
+    
+    .products-linkk::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0px;   
+      width: 0;
+      height: 2px;
+      background-color: black; 
+      transition: width 0.4s ease-in-out;
+    }
+
+ 
+    .products-linkk:hover::after {
+      width: 100%;
+    }
+
+    
+
+
+   
+
+
+.custom-card {
+  transition: transform 0.3s ease;
+}
+
+
+.custom-card:hover {
+  animation: shakeX 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+@keyframes shakeX {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-5px); }
+  50%  { transform: translateX(5px); }
+  75%  { transform: translateX(-5px); }
+  100% { transform: translateX(0);}
+}
+
+.track{
+  transition: all .3s ease;
+
+}
+.track:hover{
+  color: black !important;
+  transition: all .3s ease;
+  cursor: pointer;
+}
+  .custom-btn {
+    background-color: #198754; 
+    color: white;
+    border: 2px solid #198754;
+    transition: all 0.3s ease-in-out;
+    padding: 10px 20px !important;
+  }
+
+  .custom-btn:hover {
+    background-color: white;
+    color: #198754;
+    border-color:transparent;
+  }
+  .cc{
+    transition: all 0.3 ease;
+  }
+  .cc:hover{
+     box-shadow: 0 4px 20px rgba(106, 105, 105, 0.6);
+    transition: all 0.3 ease;
+
+  }
+  .btt{
+    color: white !important;
+    background-color: black !important;
+  }
+  
+  .decor{
+text-decoration: none;
+color: black;
+  }
+  .decor:hover{
+color:#a83c1c;
+
+  }
+  .contact-button{
+    color: white;
+    background-color: black;
+    border: 1px solid;
+    border-radius: 10px;
+transition: all 0.5s ease !important;
+  }
+   .contact-button:hover{
+  background-color:rgb(222 16 16) !important;
+  transition: all 0.5s ease !important;
+   }
+   .contact-input{
+    padding: 20px !important;
+   }
+
+   .contact-input:focus{
+   
+    border: none !important;
+   }
+   .texttt:focus{
+    border: none !important;
+   }

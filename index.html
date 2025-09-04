@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merto</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="d-flex flex-row justify-content-between align-items-center px-5 ">
+<div class="d-flex flex-row gap-3 align-items-center " >
+
+  <div class="dropdown">
+    <img src="https://merto-be87.kxcdn.com/merto/wp-content/plugins/themesky-demo/images/flags/english.png" alt="">
+  <a class="btn  dropdown-toggle border-0 eng" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    English
+  </a>
+  <ul class="dropdown-menu d-flex flex-row align-items-center" >
+    <li><a class="dropdown-item" href="#"><img src="https://www.marefa.org/images/thumb/9/9a/Flag_of_Spain.svg/1200px-Flag_of_Spain.svg.png" class="w-25" alt=""></a></li>
+    <span style="transform: translateX(-50px);">Espaniola</span>
+  </ul>
+
+</div>
+<div id="usd" class="dropdown">
+  <button class="btn  dropdown-toggle border-0 mo" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+  USD
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div>
+<span class="fs-5">|</span> 
+<nav class="left-nav d-flex gap-3 align-items-center " >
+<a href="#">Track Order</a>
+<a href="/contact.html">Contact</a>
+<a href="#">FAQs</a>
+</nav>
+</div>
+<div class="d-flex flex-row gap-3">
+<nav class="right-nav d-flex gap-3 tik" >
+<a href="#"><i class="bi bi-facebook"></i></a>
+<a href="#"><i class="bi bi-tiktok"></i></a>
+<a href="#"><i class="bi bi-youtube"></i></a>
+<a href="#"><i class="bi bi-instagram"></i></a>
+<a href="#"><i class="bi bi-twitter-x"></i></a>
+</nav>
+<span>|</span>
+
+
+<a href="#"  onclick="openApp(event)" class="text-decoration-none  contactus " >
+   Contact us 24/7 <span class="fw-bold">(+92)39427879</span>
+</a>
+
+
+<script>
+  function openApp(e) {
+    e.preventDefault();
+    window.location.href = "whatsapp://send?phone=+201234567890&text=Hello%20from%20my%20website!";
+  }
+</script>
+
+</div>
+</section>
+
+ <hr>
+<!-- search div -->
+
+
+<div class="d-flex flex-row align-items-center p-3 z-3  " id="myDiv" >
+<a class=" w-25 ms-5 " href="#"><img class="img-fluid  w-50 " src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/logo-furniture.png" alt="Merto"></a>
+   <nav class="navbar h-50  rounded w-50 me-5" style="background-color: #f8f4f4;">
+
+<div class="d-flex align-items-center  rounded px-2" style="width: 500px;">
+
+  <!-- Dropdown -->
+  <div class="dropdown">
+    <button class="btn dropdown-toggle fw-bold border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+      All Categories
+    </button>
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="#">Furniture</a></li>
+      <li><a class="dropdown-item" href="#">Lighting</a></li>
+      <li><a class="dropdown-item" href="#">Decor</a></li>
+    </ul>
+  </div>
+
+  <!-- Divider -->
+  <span class="mx-2 text-muted">|</span>
+
+  <!-- Search input -->
+  <input type="text" class="form-control border-0 bg-transparent" placeholder="Search for products..." style="box-shadow: none;">
+
+  <!-- Search button -->
+  <button class="btn d-flex align-items-center justify-content-center" 
+          style="background-color: #a63d24; color: white; width: 45px; height: 45px; border-radius: 6px;transform: translateX(250px);">
+    <i class="bi bi-search " ></i>
+  </button>
+</div>
+
+</nav>
+<!-- right -->
+<div class="d-flex flex-row align-items-center">
+   <div class="d-flex flex-row gap-5">
+
+    <i class="bi bi-person me-3 fs-4 gap-3" >Account</i></div>
+   <button type="button" class="btn btn-outline-transparent position-relative">
+  <i class="bi bi-heart" style="font-size: 25px;"></i>
+  <span class="position-absolute bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+        style="width:25px; height:25px; font-size:15px; top:-1px; right:-2px;">
+    0
+  </span>
+</button>
+
+   <button type="button" class="btn btn-outline-transparent position-relative">
+  <i class="bi bi-cart" style="font-size: 25px;"></i>
+<span class="position-absolute bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+        style="width:25px; height:25px; font-size:15px; top:-1px; right:-2px;">
+    0
+  </span>
+
+</button>
+</div>
+</div>
+<script>
+  const myDiv = document.getElementById("myDiv");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY >= window.innerHeight * 0.7) { 
+      myDiv.classList.add("fixed");
+    } else {
+      myDiv.classList.remove("fixed");
+    }
+  });
+</script>
+<!-- dropdowns -->
+ <div class="d-flex flex-row  justify-content-around" style="margin-left: 270px;">
+<div class="d-flex flex-row justify-content-center  align-items-center  p-2">
+<div class="dropdown">
+  <a class="btn text-black  dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Home
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div>
+<div class="dropdown">
+  <a class="btn text-black y dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Shop
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div>
+<div class="dropdown">
+  <a class="btn  text-black dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+ Products
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div>
+<div class="dropdown">
+  <a class="btn dropdown-toggle text-black"  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Pages
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div>
+<div class="d-flex gap-3 blog">
+<a href="#">Blog</a>
+<a href="#">About Us</a>
+</div></div>
+<div class="dropdown">
+  <a class="btn  dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Recently viewed
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+  </ul>
+</div></div>
+
+<!-- header -->
+   <div id="carouselExampleIndicators" class="carousel slide position-relative">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner ">
+    <div class="carousel-item active">
+
+<div class="first container-fluid w-100 " style="background-color: #e0ccbc;"  >
+  <div class="d-flex flex-column align-items-center " style="transform: translate(-190px,130px);" >
+    <span   class="fs-5 text-black   " style="transform:translateX(-55px) ;">Made in itally</span >
+<h1 class="fs-1 text-black fw-bold">BEST Seller<br>Sofa & Chair<br> Livingroom </h1>
+<button class="btn btn-outline-transparent border border-black fw-bold gg fs-6 p-2" >SHOP NOW</button>
+</div>
+</div>
+</div>
+ <div class="carousel-item">
+     <div class="second container-fluid w-100 " style="background-color: #e0ccbc;"
+     ><div class="d-flex flex-column  align-items-center " style="transform: translate(-190px,130px);"><span  class="fs-5 text-black   " style="transform:translateX(-50px) ;">Made in itally</span >
+<h1>Full Bed &<br> Upholstered <br>Headboard </h1>
+    <button class="btn btn-outline-transparent border border-black fw-bold gg fs-6 p-2" >SHOP NOW</button>
+  </div>
+</div></div>
+    <div class="carousel-item">
+<div class="third second container-fluid w-100 " style="background-color: #e0ccbc;"
+     ><div class="d-flex flex-column  align-items-center " style="transform: translate(-190px,130px);"><span  class="fs-5 text-black   " style="transform:translateX(-42px) ;">Made in itally</span >
+<h1>Modern<br> Dining Set <br>For Kitchen </h1>
+    <button class="btn btn-outline-transparent border border-black fw-bold gg fs-6 p-2" >SHOP NOW</button>
+  </div>
+</div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+<d  iv class="list-group  " style="position: absolute;top: -45px; left: 70px; width: 350px;height: 500px;" >
+  <a href="#" class="list-group-item list-group-item-action active d-flex flex-row  align-items-center justify-content-between " style="background-color: #a83c1c;" aria-current="true">
+    <div class="d-flex flex-row align-items-center">
+    <i class="bi bi-list fs-3"></i>
+    <span  class="fs-5 fw-bold mt-1 ms-2">Shop by Categories </span >
+    </div>
+    <i class="bi bi-chevron-down"></i>
+  </a>
+  <a href="#" class="list-group-item list-group-item-action">
+<i class="bi bi-tools"></i>
+    <span>Sale of</span>
+  </a>
+  <a href="#" class="list-group-item list-group-item-action d-flex flex-row gap-2">
+    <i class="bi bi-tools"></i>
+    <span>Kitchen Tools</span>
+  </a>
+  <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>living room</span></a>
+  <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>bed room</span></a>
+    <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>dining room</span></a>
+      <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>bathroom</span></a>
+        <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>kitchen</span></a>
+          <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>outdoor</span></a>
+            <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools"></i>
+    <span>home decoration</span></a>
+
+
+
+</div>
+
+
+  <div class="d-flex flex-row justify-content-center align-items-center gap-4 m-5 p-4">
+    <div class="d-flex flex-row align-items-center">
+
+    <i class="bi bi-truck track" style="font-size: 50px;color: #69727d;"></i>
+    <div class="d-flex flex-column m-4">
+    <span >Fast,Free shipping</span >
+    <span >On order over$50</span >
+    </div>
+    </div>
+    <div style="color: #69727d;" class="fs-2">|</div>
+    <div class="d-flex flex-row align-items-center">
+<div class="d-flex flex-row align-items-center">
+    <i class="bi bi-clock track" style="font-size: 50px;color: #69727d;"></i>
+    <div class="d-flex flex-column m-4" >
+      <span >Next Day Delivary</span >
+    <span >Free– spend over $99</span ></div>
+    </div>
+    <div style="color: #69727d;" class="fs-2 ">|</div>
+    <div class="d-flex flex-row align-items-center">
+<i class="bi bi-tag track" style="font-size: 50px;color: #69727d;"></i>
+<div class="d-flex flex-column m-4">
+  <span >Low Price Guarantee</span >
+<span >We offer competitive prices</span > </div>
+</div>
+<div style="color: #69727d;" class="fs-2">|</div>
+</div>
+<div class="d-flex flex-row align-items-center">
+<i class="bi bi-hand-thumbs-up track" style="font-size: 50px;color: #69727d;" class="fs-2 "></i></i>
+<div class="d-flex flex-column m-4"><a >Quality Guarantee
+</a >
+<a >We Guarantee Our Products</a ></div>
+  </div> 
+</div>
+
+</head>
+<div class="d-flex flex-row justify-content-around ">
+<h1 class="text-black fw-bold fs-3 " style="transform: translateX(-105px);">
+   Don't miss this week's sales
+
+</h1>
+<a href="#" class="text-dark fs-6 products-link" style="transform: translateX(105px);">
+  See All Products
+</a>
+</div>
+<div>
+<!-- first car -->
+ 
+  <div class="owl-carousel container mb-4 mt-3 ">
+    <div class="itemm ">
+      <div class="card position-relative " >
+        
+  <img   src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-6-700x700.jpg" alt="">
+  
+   <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+   <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-3 fs-5 ab" style="background-color: #A3381C ;">-33%</span>
+  <div class="card-body">
+
+    <p class="card-text ">
+14-inch Fasion Simplicity<br> Quality Wall Clock, Home Decor</p>
+        <span  style="font-size: 20px;">$50</span> <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$75</span>
+        
+        
+    <div class="d-flex flex-row text-black fs-6 gap-2">
+      <i class="bi bi-star-fill"></i>
+    <i class="bi bi-star-fill"></i>
+    <i class="bi bi-star-fill"></i>
+    <i class="bi bi-star-fill"></i>
+    <i class="bi bi-star-half"></i></div>
+  </div>
+</div></div>
+    <div class="itemm"><div class="card" >
+   <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-3.jpg" alt="">
+    <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+    <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 fs-5  ab" style="background-color: #A3381C ;color: white;">-20%</span>
+  <div class="card-body">
+    <p class="card-text">Studio Designs Home, Heather <br>Studio Designs Chair</p>
+        <a  style="font-size: 20px;">$192 <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$239</span></a >
+    <div class="d-flex flex-row text-black fs-6 gap-2">
+        <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+    </div>
+  </div>
+</div></a ></div>
+
+    <div class="itemm"><div class="card" >
+  <img src="https://demo.theme-sky.com/merto/wp-content/uploads/2024/05/furniture-5-1024x1024.jpg" class="card-img-top" alt="...">
+   <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+   <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 fs-5  ab" style="background-color:  #a83c1c ;">-43%</span>
+
+  <div class="card-body">
+    
+    <p class="card-text">Mid Century Modern Round <br>Dining Table in Oak
+</p>
+    <a  style="font-size: 20px;">$569 <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$1,099</span></a >
+        <div class="d-flex flex-row text-black fs-6 gap-2">
+        <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+    </div>
+  </div>
+</div></div>
+    <div class="itemm"><div class="card" >
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/196-700x700.jpg" class="card-img-top" alt="...">
+   <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+   <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 fs-5  bg-secondary text-white ab">SOLD OUT</span>
+  <div class="card-body">
+    <p class="card-text">High seating comfort with built<br> in armrest
+</p>
+        <a  style="font-size: 20px;">$1,465 <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$1,536</span></a >
+     <div class="d-flex flex-row text-black fs-6 gap-2">
+        <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+    </div>
+  </div>
+</div></div>
+      <div class="itemm"><div class="card" >
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-29-700x700.jpg" class="card-img-top" alt="...">
+   <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+   <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 fs-5  ab " style="background-color:  #A3381C ;">-26%</span>
+  <div class="card-body">
+    <p class="card-text">Slate Table Lamp with Natural <br>Slate Finish
+</p>
+        <a  style="font-size: 20px;">$138 <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$188</span></a >
+        
+    <div class="d-flex flex-row text-black fs-6 gap-2">
+      <i class="bi bi-star"></i>
+      <i class="bi bi-star"></i>
+      <i class="bi bi-star"></i>
+      <i class="bi bi-star"></i>
+      <i class="bi bi-star"></i>
+    </div>
+  </div>
+</div></div>
+  </div>
+
+
+<script>
+  $(document).ready(function(){
+    $(".owl-carousel").owlCarousel({
+      loop:true,
+      nav:true,
+      autoplay:true,
+      autoplayTimeout:3000,
+      items:5,
+      responsive:{
+        0:{ items:2 },
+        600:{ items:3 },
+        1000:{ items:5 }
+      }
+    });
+  });
+</script>
+</div>
+
+<div class="container">
+  <div class="row">
+
+    <div class="col-md-6 p-0 position-relative vv overflow-hidden  h-100 " style="background-color: #7da588; height: 100%;">
+      <img src="Screenshot 2025-09-03 185247.png" class="img-fluid w-100 card-img " alt="Sofa">
+      <div class="position-absolute top-0 start-0 p-5 text-white">
+        <p class="fw-bold">DESIGN BY COZY</p>
+        <h2 class="fw-bold">Modern Mini Couch</h2>
+        <p>51 Inches Loveseat Sofa</p>
+        <button class="btn btn-outline-light">SHOP NOW</button>
+      </div>
+    </div>
+
+
+    <div class="col-md-6 p-0 container">
+      <div class="row h-100">
+
+        <div class="col-12  p-0 position-relative vv overflow-hidden  " style="background-color: #f9f9f9; height: 50%;">
+          <img  src="Screenshot 2025-09-03 185425.png" class="card-img img-fluid w-100 boot" alt="">
+          <div class="position-absolute top-0 start-0 p-4 text-dark">
+            <a >Plant Pots<br> Only <span class="fw-bold " style="border-bottom: black;">$14.00</span></a >
+            <p>Don’t miss the opportunity…</p>
+            <button class="btn btn-outline-dark">SHOP NOW</button>
+          </div>
+          <div class="position-absolute top-0 end-0 bg-danger text-white rounded-circle p-2 m-3">
+            -30%
+          </div>
+          
+        </div>
+        <div class="col-12 p-0 position-relative vv overflow-hidden " style="background-color: #b5a89e; height: 48%; transform: translateY(-13px);">
+          <img src="Screenshot 2025-09-03 185402.png" class="card-img img-fluid w-100" alt="Lamp">
+          <div class="position-absolute top-0 start-0 p-4 text-white">
+            <p class="fw-bold">NEW ARRIVALS</p>
+            <span  class="fw-bold">Romina Table Lamp</span >
+            <p>Creates gentle elegance</p>
+            <button class="btn btn-outline-light">SHOP NOW</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="position-relative container   " style="height: 300px;">
+<h1 class="text-center fw-bold fs-3 p-4 text-black">Cyber Weekend</h1>
+<div class="position-absolute  d-flex flex-row gap-5">
+
+<div class=" hh d-flex  text-center rounded-circle p-5 fw-bold fs-1 " style="border:1px solid #A3381C; color: #A3381C;background-color: white;" >+10%<br>OFF</div>
+<div class="hh d-flex  text-center rounded-circle  p-5 fw-bold fs-1" style="border:1px solid #A3381C; color: #A3381C;background-color: white;" >+20%<br>OFF</div>
+<div class=" hh d-flex  text-center  rounded-circle  p-5 fw-bold fs-1" style="border:1px solid #A3381C; color: #A3381C;background-color: white;" >+30%<br>OFF</div>
+<div class=" hh d-flex  text-center  rounded-circle  p-5 fw-bold fs-1" style="border: 1px solid #A3381C; color: #A3381C;background-color: white;">+40%<br>OFF</div>
+<div class="d-flex  text-center rounded-circle  p-5 fw-bold fs-1 "  style="border:1px  Solid#A3381C; background-color:#a83c1c;color: white;">+50%<br>OFF</div>
+</div>
+<div class=" container-fluid z-n1 bg-light">
+  <h1 class="sale-text position-absolute text-center">SALE OFF</h1>
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<button id="backToTop" class="btn btn-success position-fixed rounded-circle scroll-butt"
+        style="bottom: 20px; right: 20px; display: none; z-index: 999;">
+  ↑
+</button>
+
+<script>
+l
+  window.addEventListener("scroll", function () {
+    let btn = document.getElementById("backToTop");
+    if (window.scrollY > window.innerHeight) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  });
+
+
+  document.getElementById("backToTop").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<div>
+<div class="container col-6">
+<img  src="https://demo.theme-sky.com/merto/shop/light-luxury-urban-leather-lounge-chair-home-living-room/" alt="">
+</div>
+<div class="container col-3">
+<img class="w-100" src="https://images.search.yahoo.com/images/view;_ylt=AwrFD4ffNLdom3MK_o6JzbkF;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2VlYzIxNzhlOTM5Mjc4NGZiZGQ0MGVjY2FiYjZhNTQ0BGdwb3MDNTAEaXQDYmluZw--?back=https%3A%2F%2Fimages.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dplants%2Bpots%26ei%3DUTF-8%26type%3DE210US91105G0%26fr%3Dmcafee%26fr2%3Dp%253As%252Cv%253Ai%252Cm%253Asb-top%26tab%3Dorganic%26ri%3D50&w=720&h=500&imgurl=www.flowerpower.com.au%2Fwordpress%2Fwp-content%2Fuploads%2F2023%2F01%2Ffibreclay-ashton-pots.jpg&rurl=https%3A%2F%2Fwww.flowerpower.com.au%2Fgarden-advice%2Fgardening%2Fmake-a-statement-best-extra-large-pots-for-indoor-outdoor-plants%2F&size=113KB&p=plants+pots&oid=eec2178e9392784fbdd40eccabb6a544&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&fr=mcafee&tt=Make+a+statement%3A+Best+extra+large+pots+for+indoor+%26+outdoor+plants+...&b=0&ni=160&no=50&ts=&tab=organic&sigr=x_IuRVpzxV15&sigb=1T5Foo81t0rK&sigi=zVHlb7fQdl2G&sigt=AgkrNWlbsYdS&.crumb=6J6D0wFvlTb&fr=mcafee&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&type=E210US91105G0" alt="">
+</div>
+<div class="container col-3">
+<img class="w-100" src="https://images.search.yahoo.com/images/view;_ylt=AwrFRpUWNbdogt4eWHyJzbkF;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2FiMDQ0ZjhlOWUyMzY5OGRkNDJhN2JhMzdhN2E3NjgyBGdwb3MDOTYEaXQDYmluZw--?back=https%3A%2F%2Fimages.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dtable%2Blamp%26ei%3DUTF-8%26type%3DE210US91105G0%26fr%3Dmcafee%26fr2%3Dp%253As%252Cv%253Ai%252Cm%253Asb-top%26nost%3D1%26tab%3Dorganic%26ri%3D96&w=1400&h=785&imgurl=www.ikea.com%2Fglobal%2Fassets%2Frange-categorisation%2Fimages%2Ftable-lamps-10732.jpeg&rurl=https%3A%2F%2Fwww.ikea.com%2Fqa%2Fen%2Fcat%2Ftable-lamps-10732%2F&size=52KB&p=table+lamp&oid=ab044f8e9e23698dd42a7ba37a7a7682&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&fr=mcafee&tt=Shop+Table+%26+Bedside+Lamps+in+Qatar+%7C+Special+Offer+-+IKEA&b=61&ni=160&no=96&ts=&tab=organic&sigr=jR0tf6hEjphR&sigb=pkJe7eu2AEmS&sigi=ayiz53Px6ON7&sigt=fIuVvtFDOnVC&.crumb=6J6D0wFvlTb&fr=mcafee&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&type=E210US91105G0" alt="">
+</div>
+</div>
+
+
+<div class="d-flex flex-column align-items-center">
+
+
+<h1>New Arrivals</h1>
+
+<div class="d-flex flex-row  ">
+<div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-7.jpg" class="card-img-top position-relative" alt="..." class=" position: relative; ">
+   <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 " style="background-color: rgb(254, 45, 45) ;">Hot</span>
+  <div class="card-body">
+   <p class="card-text">Milo Brass And Black Metal Lamp<br>
+    Ø18cm x
+30cm
+   </p>
+
+   <a  >$82</a >
+  </div
+  >  <div class="icons  d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light "
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div>
+<div class="card cc position-relative" style="width: 18rem; ">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-14.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+
+    <p class="card-text">Light Luxury Urban Leather<br>Lounge Chair Home Living Room</p>
+    <a >$179</a >
+  </div>
+<div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-17.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Howard Chandelier six Long<br>Arms- Gunmetal</p>
+    <a >$745</a >
+  </div>
+
+   <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+  
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-6.jpg" class="card-img-top" alt="...">
+     <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 " style="background-color: #A3381C ;">-33%</span>
+  <div class="card-body">
+    <p class="card-text">14-inch Fasion Simplicity Quality<br>Wall Clock ,Home Decor</p>
+    <a  style="font-size: 20px;">$50 <span style="text-decoration: line-through;color:darkgray;font-size: 18px;">$75</span></a >
+  </div><div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-16.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Drawer Record Storage Cabinet<br>Turntable Stand</p>
+    <a >$108</a >
+  </div>
+  
+    <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+</div>
+</div >
+</div>
+<div class="d-flex flex-row">
+<div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-4.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Solid Wood Rattan Tv Unit- Natural Finish</p>
+    <a >$178</a >
+  </div>
+    <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+</div>
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-10-700x700.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Stickley Furniture Mission<br>Collection Oak Tall Bookcase</p>
+    <a >$293</a >
+  </div>
+    <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-3-700x700.jpg" class="card-img-top" alt="...">
+     <span class="position-absolute   text-white rounded-1 ms-2 mt-3 px-2 " style="background-color:#a83c1c ;">-20%</span>
+  <div class="card-body">
+    <p class="card-text">Studio Design Home,Heather<br>Studio Design Chair</p>
+    <a >$192</a >
+  </div>
+    <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div><div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-8-700x700.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Geo Carved Almond Brown Kids<br>Performance Area Rug</p>
+    <a >$449</a >
+  </div>
+   <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+</div>
+</div>
+
+<div class="card cc" style="width: 18rem;">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-15-700x700.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Modern Large Accent Lounge<br>Chair,Leisure Sofa Armchair</p>
+    <a >$143</a ></div>
+    <div class="icons d-flex flex-column  position-absolute end-0">
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="WishList"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-heart"></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-arrow-left-right"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-search"></i></i>
+</button>
+<button type="button"
+        class="btn btn-light"
+        data-bs-toggle="tooltip"
+        data-bs-placement="left"
+        data-bs-title="Tooltip on left"
+        data-bs-custom-class="tooltip-black">
+  <i class="bi bi-cart"></i></i>
+</button>
+
+</div>
+</div>
+  
+</div></div>
+<div class="texa d-flex justify-content-center mb-3 mt-3" >
+   <a  class="fs-6 text-center products-linkk" >See All Products</a >
+</div>
+
+<!--  -->
+<div class="d-flex flex-row gap-5 align-items-center" style="background-image: url(https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/04/payments-2-1.png); background-size: contain; background-position: center;background-repeat: no-repeat;background-color: #d3efdb;width: 80%;padding: 20px;background-position: right;margin-left: 10px; transform: translateX(200px);">
+  <div>
+    <p style="font-size: 30px;color: black; font-weight: 700;">Earn Cash Back For The <br>Things You Buy Every Where</p>
+    <span style="color: #141a15;font-size: 15px;">
+      Application via Merto. <a href="#" class="text-black products-linkk"> Terms & Conditions.</a>
+    </span>
+  </div>
+  <button class="btn btn-success   fw-bold custom-btn">
+  View More
+</button>
+</div>
+
+
+<div class="d-flex flex-column align-items-center m-4">
+<div >
+  <h1 class="text-black d-flex text-center">Shop by Department</h1>
+</div>
+<div class=" container m-auto p-2">
+ <div class="row justify-content-center text-center g-4" >
+<div class="col-6 col-md-3 custom-card ">
+  <img class="rounded-circle w-100 " src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/image-box-1.jpg" alt=""><div class="text-black m-2 fw-bold">Coffee Table from $20</div><a href="#" class="text-black m-2 fw-bold fs-6 products-linkk">Shop Now<i class="bi bi-arrow-right"></i></a></div>
+
+
+  <div class="col-6 col-md-3 custom-card"><img class="rounded-circle w-100 "   src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/image-box-2.jpg" alt=""><div class="text-black m-2 fw-bold">Sectionals from $300</div><a href="#"  class="text-black m-2 fw-bold fs-6 products-linkk">Shop Now <i class="bi bi-arrow-right"></i></a></div>
+
+
+<div class="col-6 col-md-3 custom-card"> <img class="rounded-circle w-100  " src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/image-box-3.jpg" alt=""><div class="text-black m-2 fw-bold">Flower Vase from $5</div><a href="#" class="text-black m-2 fw-bold fs-6 products-linkk">Shop Now <i class="bi bi-arrow-right"></i></a></div>
+
+<div class="col-6 col-md-3 custom-card"> <img class="rounded-circle w-100" src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/image-box-4.jpg" alt=""><div class="text-black m-2 fw-bold ">Headboard Sale Off</div><a href="#" class="text-black m-2 fw-bold fs-6 products-linkk">Shop Now <i class="bi bi-arrow-right"></i></a></div>
+
+
+</div></div></div>
+<hr>
+
+
+  <div class="owl-carousel my-slider m-4">
+    <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-2-200x80.jpg" alt="" class="w-75"></a ></div>
+    <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-3.jpg" alt="" class="w-75"></a ></div>
+    <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-4.jpg" alt="" class="w-75"></a ></div>
+    <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-5.jpg" alt="" class="w-75"></a ></div>
+    <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-6.jpg" alt="" class="w-75"></a ></div>
+        <div class="item"><a ><img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/furniture-brand-1.jpg" alt="" class="w-75"></a ></div>
+  </div>
+  <script>
+$(".my-slider").owlCarousel({
+  loop:true,
+  nav:false,
+  autoplay:true,
+  autoplayTimeout:3000,
+  responsive:{
+    0:{ items:2 },
+    600:{ items:3 },
+    1000:{ items:6 }
+  }
+});
+
+</script>
+<footer style="background-color: #f7f7f7; display: flex; flex-direction: column; align-items: center; ">
+  <section>
+<div style="text-align: center;" >
+  <h1>Join our newsletter</h1>
+  <a >Get recommendations, tips, updates, promotions and more.</a >
+  <form class="mt-3">
+  <div  class="position-relative " style="max-width: 700px; transform: translateX(-150px);">
+    <input style="border: 1px transparent ;padding: 20px; width: 700px;" type="email" placeholder="Enter Your Email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <i class="bi bi-arrow-right position-absolute top-50 end-0 me-2 translate-middle-y ms-3 arrow-icon" style="transform: translateX(300px) !important; "></i>
+  </div>
+  
+</form>
+</div>
+</section>
+<section class="d-flex flex-row mt-5">
+<div class="d-flex flex-column align-items-center gap-4">
+
+<div class="d-flex flex-column gap-2">
+  <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/09/logo-furniture.png" alt="" class="w-25 img-fluid">
+  <div class="d-flex flex-row align-items-center">
+<i class="bi bi-geo-alt-fill fs-4"></i>
+<div >29 SE 2nd Ave, Miami lorida 33131,<br> United States</div >
+</div>
+
+<div class="d-flex flex-row align-items-center gap-2" >
+  <i class="bi bi-envelope fs-4"></i>
+  <a  class="mb-0">info@example.com</a >
+</div>
+<div class="foot">
+<a href="#" class="fw-bold ">(+92) 3942 7879</a></div>
+</div></div>
+
+<div class="d-flex flex-column gap-4 me-5">
+
+<span class="fw-bold text-black " >SHOP MORE</span >
+  <div class="d-flex flex-row gap-5">
+<div class="d-flex flex-column gap-3 foot">
+
+<a href="">New Arrival</a >
+<a  href="">Sale off</a >
+<a href="">Living Room</a >
+<a href="">Bedroom</a >
+<a href="">Dinner Room</a >
+</div>
+<div class="d-flex flex-column gap-3 foot">
+  <a href="">Bathroom
+</a >
+  <a href="">
+Kitchen Room
+  </a>
+  <a href="">
+Home Office
+</a >
+<a href="">
+Home Decoration
+</a >
+<a href="">
+Outdoor</a ></div>
+</div>
+
+
+
+</div>
+<div class="d-flex flex-column align-items-center me-5 gap-4 foot">
+<span class="fw-bold text-black ">SHOPPING</span >
+<div class="d-flex flex-column text-center  gap-3" >
+<a href="">Wishlist</a >
+<a href="">Shop by Brand</a >
+<a href="">Offers</a >
+<a href="">Track order</a >
+<a href="">Size Guide</a >
+</div>
+
+</div>
+<div class="d-flex flex-column align-items-center gap-4 me-5 foot">
+  <span  class=" fw-bold text-black ">INFOMATION</span>
+
+<div class="d-flex flex-column text-center gap-3 ">
+<a href="">Track Order</a>
+<a href="">Shipping & Returns</a>
+<a href="">About us</a>
+<a href="">Help</a>
+<a href="">Gift Cards</a>
+</div>
+</div>
+<div class="d-flex flex-column align-items-center gap-4 foot">
+  <span class=" fw-bold text-black ">ACCOUNT</span>
+
+<div class="d-flex flex-column text-center gap-3 ">
+<a href="">Cart</a>
+<a href="">My account</a>
+<a href="">My orders</a>
+<a href="">Wishlist</a>
+<a href="">Affiliate Program</a>
+</div>
+</div>
+
+</section>
+
+<hr style=" height:1px; width:1100px; margin: 0 auto; background:#000; border:0;">
+<div class="d-flex flex-row justify-content-between p-4 m-2">
+<h6 class="text-body-tertiary ">Copyright © Merto. All Rights Reserved</h6>
+<div class="foot d-flex gap-4">
+<a href="" class=""><i class="bi bi-facebook"></i></a>
+<a href="" class="foot"><i class="bi bi-tiktok"></i></a>
+<a href="" class="foot"><i class="bi bi-twitter-x"></i></a>
+<a href="" class="foot"><i class="bi bi-youtube"></i></a>
+<a href="" class="foot"><i class="bi bi-instagram"></i></a></div>
+<div class="w-25 ">
+<img class="img-fluid" src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/04/payment-icons-2.png" alt="">
+
+</div></div>
+</footer>
+
+
+<button id="backToTop" class="btn btn-success position-fixed rounded-circle"
+        style="bottom: 20px; right: 20px; display: none; z-index: 999;">
+  ↑
+</button>
+
+<script>
+ 
+  window.addEventListener("scroll", function () {
+    let btn = document.getElementById("backToTop");
+    if (window.scrollY > window.innerHeight) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  });
+
+ 
+  document.getElementById("backToTop").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+      new bootstrap.Tooltip(el, { container: 'body' }); 
+    });
+  });
+</script>
+</body>
+</html>
